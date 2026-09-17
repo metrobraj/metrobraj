@@ -1,7 +1,7 @@
 # Hi, I'm Brajendra Pandey  
 ## First-year Computer Science and Engineering student at VIT Vellore.  
   
-I usually learn things by the fly. I make cool projects and real-world solutions to real-world problems I see around us.
+I usually learn things by the fly. I make cool projects and real-world solutions to real-world problems I see around me.
   
   
 
