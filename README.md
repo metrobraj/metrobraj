@@ -1,7 +1,6 @@
 # Hi, I'm braj
-## im a first year computer science major
-  
-I usually learn things by the fly, and love making cool stuff happen
+
+I liking making cool stuff
   
   
 
