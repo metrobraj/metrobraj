@@ -1,6 +1,6 @@
 # Hi, I'm braj
 
-I liking making cool stuff
+I like making cool stuff
   
   
 
